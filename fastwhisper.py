@@ -44,7 +44,7 @@ def create_json_file(result):
 def main():
     col1, col2, col3 = st.columns([1, 2, 1])  # Center col2
     with col2:
-        st.image("C:/Users/sree2/OneDrive/Desktop/Fast Whisper/RHV.png", width=500)
+        st.image("RHV.png", width=500)
 
     st.title("Meeting Transcriber")
     st.markdown("Upload your audio or video file and get accurate transcription using Faster-Whisper (CPU-Only)")
@@ -193,4 +193,5 @@ def main():
         st.info("👆 Please upload an audio or video file to start transcription.")
 
 if __name__ == "__main__":
+
     main()
